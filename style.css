@@ -1,0 +1,36 @@
+body {
+  font-family: sans-serif;
+  background: #fffaf0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.container {
+  padding: 2rem;
+}
+
+input, button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin: 10px;
+}
+
+button {
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#confirmation {
+  margin-top: 20px;
+  font-weight: bold;
+  color: green;
+}
+
+#indiaMap {
+  margin-top: 40px;
+  border: 1px solid #ccc;
+}
